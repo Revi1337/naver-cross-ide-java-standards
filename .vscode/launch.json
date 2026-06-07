@@ -1,0 +1,38 @@
+{
+    // Configuration Guide:
+    // - "mainClass": Set to "" to dynamically prompt for main class, or specify full package path.
+    //                Example: "revi1337.antispring.AntiSpringApplication"
+    // - "projectName": Automatically inferred in single-module projects. (Optional)
+    // - "vmArgs": Can be omitted if JVM arguments (e.g. active profiles, memory settings) are not needed. (Optional)
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "CrossIdeApplication",
+            "request": "launch",
+            "mainClass": "revi1337.crosside.CrossIdeApplication",
+            "projectName": "naver-cross-ide-java-standards"
+        },
+        {
+            "type": "java",
+            "name": "CrossIdeApplication",
+            "request": "launch",
+            "mainClass": "revi1337.crosside.CrossIdeApplication",
+            "projectName": "anti-spring"
+        },
+        {
+            "type": "java",
+            "name": "AntiSpringApplication",
+            "request": "launch",
+            "mainClass": "revi1337.antispring.AntiSpringApplication",
+            "projectName": "anti-spring"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot - Run Application",
+            "request": "launch",
+            "mainClass": "",
+            "vmArgs": "-Dspring.profiles.active=local"
+        }
+    ]
+}

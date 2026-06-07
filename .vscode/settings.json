@@ -1,0 +1,39 @@
+{
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "always"
+    },
+    "java.format.settings.url": "${workspaceFolder}/.vscode/rule-config/naver-eclipse-formatter.xml",
+    "java.checkstyle.configuration": "${workspaceFolder}/.vscode/rule-config/naver-checkstyle-rules.xml",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.jdt.ls.lombokSupport.enabled": true,
+    "java.completion.importOrder": [
+        "#",
+        "java",
+        "javax",
+        "org",
+        "net",
+        "com",
+        "",
+        "com.nhncorp",
+        "com.navercorp",
+        "com.naver"
+    ],
+    "java.sources.organizeImports.starThreshold": 999,
+    "java.sources.organizeImports.staticStarThreshold": 1,
+    "files.exclude": {
+        "**/.git": true,
+        "**/.DS_Store": true,
+        "**/.gradle": true,
+        "**/build": false,
+        "**/.mvn": true,
+        "**/target": false
+    },
+    "search.exclude": {
+        "**/.gradle": true,
+        "**/build": false,
+        "**/.mvn": true,
+        "**/target": false
+    }
+}

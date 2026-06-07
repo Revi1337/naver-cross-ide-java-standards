@@ -1,0 +1,11 @@
+{
+    "recommendations": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-boot-dev-pack",
+        "vscjava.vscode-gradle",
+        "redhat.vscode-yaml",
+        "EditorConfig.EditorConfig",
+        "shengchen.vscode-checkstyle",
+        "SonarSource.sonarlint-vscode"
+    ]
+}

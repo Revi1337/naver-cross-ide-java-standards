@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CheckStyle-IDEA" serialisationVersion="2">
+    <checkstyleVersion>13.5.0</checkstyleVersion>
+    <scanScope>JavaOnly</scanScope>
+    <suppressErrors>true</suppressErrors>
+    <option name="thirdPartyClasspath" />
+    <option name="activeLocationIds" />
+    <option name="locations">
+      <list>
+        <ConfigurationLocation id="bundled-sun-checks" type="BUNDLED" scope="All" description="Sun Checks">(bundled)</ConfigurationLocation>
+        <ConfigurationLocation id="bundled-google-checks" type="BUNDLED" scope="All" description="Google Checks">(bundled)</ConfigurationLocation>
+        <ConfigurationLocation id="7796bb58-254e-463e-b816-c2d9070e8c68" type="LOCAL_FILE" scope="All" description="Naver Checks">
+          $PROJECT_DIR$/.idea/rule-config/naver-checkstyle-rules.xml
+          <option name="properties">
+            <map>
+              <entry key="suppressionFile" value="&lt;?xml version=&quot;1.0&quot;?&gt; &lt;!DOCTYPE suppressions PUBLIC &quot;-//Puppy Crawl//DTD Suppressions 1.1//EN&quot; &quot;http://www.puppycrawl.com/dtds/suppressions_1_1.dtd&quot;&gt;  &lt;suppressions&gt; &lt;/suppressions&gt;" />
+            </map>
+          </option>
+        </ConfigurationLocation>
+      </list>
+    </option>
+  </component>
+</project>

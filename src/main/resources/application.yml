@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: naver-cross-ide-java-standards
+
+server:
+  port: 8081
+
